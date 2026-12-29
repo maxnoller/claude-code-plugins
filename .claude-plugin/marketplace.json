@@ -22,13 +22,6 @@
       "tags": ["claude-md", "agents-md", "context", "memory", "session", "optimization"]
     },
     {
-      "name": "writing-modern-python",
-      "description": "Opinionated modern Python patterns for 2026 — testing, typing, tooling, and more.",
-      "source": "./plugins/writing-modern-python",
-      "category": "development",
-      "tags": ["python", "testing", "typing", "tooling", "patterns"]
-    },
-    {
       "name": "ai-agent-evals",
       "description": "Opinionated patterns for evaluating AI agents and LLM outputs.",
       "source": "./plugins/ai-agent-evals",
